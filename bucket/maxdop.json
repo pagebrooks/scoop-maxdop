@@ -1,18 +1,18 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "An opinionated T-SQL formatter built on Microsoft's own parser. Runs in CI, understands the whole language, and verifies every format against your original before writing it.",
     "homepage": "https://github.com/pagebrooks/maxdop",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pagebrooks/maxdop/releases/download/v0.2.0/maxdop-0.2.0-win-x64.zip",
-            "hash": "ad560a07d777a74cfec073fcfa1bf013bfb24bbf2eccaa42617ff4810af295fe",
-            "extract_dir": "maxdop-0.2.0-win-x64"
+            "url": "https://github.com/pagebrooks/maxdop/releases/download/v0.2.1/maxdop-0.2.1-win-x64.zip",
+            "hash": "42c2ba66ed82dd5e389ea46fdf332b221393e5f36ac9984c699955d4d061b859",
+            "extract_dir": "maxdop-0.2.1-win-x64"
         },
         "arm64": {
-            "url": "https://github.com/pagebrooks/maxdop/releases/download/v0.2.0/maxdop-0.2.0-win-arm64.zip",
-            "hash": "6be80189522bd355ab686e1b028ecc576f44245cd86dd6e142816956343a8519",
-            "extract_dir": "maxdop-0.2.0-win-arm64"
+            "url": "https://github.com/pagebrooks/maxdop/releases/download/v0.2.1/maxdop-0.2.1-win-arm64.zip",
+            "hash": "d253cd9014461ec94d1524f82cfad324ee2f158200d0d4d72b9cfa3bc914e741",
+            "extract_dir": "maxdop-0.2.1-win-arm64"
         }
     },
     "bin": "maxdop.exe",
